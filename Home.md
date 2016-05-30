@@ -1,0 +1,30 @@
+Welcome to the cordova-plugin-safariviewcontroller wiki!
+
+If you liked this plugin, we invite you to check out its new (experimental) android side, powered by [Chrome custom tabs](https://developer.chrome.com/multidevice/android/customtabs).
+**Please note that this part of the plugin is not stable, so API may change in the future**
+
+## To use with Chrome custom tabs for android:
+install the master version of the plugin
+`cordova plugin add --save git@github.com:EddyVerbruggen/cordova-plugin-safariviewcontroller.git`
+
+## Documentation
+As a rule of thumb, The API is meant to be equal to the iOS version of the plugin as much as possible
+
+### isAvailable
+`isAvailable(callback)` just like in the iOS version of the plugin.
+### Show
+As in iOS it accepts an options object and a success and fail callbacks.
+`show(successCallback, failCallback, {url, color})`
+supports url and color options. any other option will be ignored.
+`successCallback` may be called once when the tab is loaded and once when it is closed.
+an object with one property: `event` that describes what happened is supplied (equals to either `'loaded'` or `'closed'`)
+You can get better performance if you will call `warmUp` and `mayLaunchUrl` before the call to `show (see below).
+but don't forget tho read through the [Best practices section](https://developer.chrome.com/multidevice/android/customtabs#bestpractices)
+### connectToService
+`connectToService(successCallback, failCallback)` - trying to connect to the Chrome's custom tabs service. you must call this method before calling any of the other methods listed below.
+### warmUp
+`warmUp(successCallback, failCallback)` - call this method whenever there's a chance the user will open an external url.
+### mayLaunchUrl
+`mayLaunchUrl(url, success, fail)` - for even better performance optimization, call this methods if there's more than a 50% chance the user will open a certain URL.
+
+ 
