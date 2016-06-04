@@ -14,8 +14,10 @@ As a rule of thumb, The API is meant to be equal to the iOS version of the plugi
 `isAvailable(callback)` just like in the iOS version of the plugin.
 ### Show
 As in iOS it accepts an options object and a success and fail callbacks.
-`show(successCallback, failCallback, {url, toolbarColor})`
-supports url and toolbarColor options. any other option will be ignored.
+`show(successCallback, failCallback, {url, toolbarColor, animated, showDefaultShareMenuItem})`
+supports url, toolbarColor and animated (only slide animation is available at the momment).
+`showDefaultShareMenuItem` (default false) - if set to true, will add a menu entry to share the current URL.
+any other option will be ignored.
 `successCallback` may be called once when the tab is loaded and once when it is closed.
 an object with one property: `event` that describes what happened is supplied (equals to either `'loaded'` or `'closed'`)
 You can get better performance if you will call `warmUp` and `mayLaunchUrl` before the call to `show (see below).
