@@ -4,7 +4,9 @@ If you liked this plugin, we invite you to check out its new (experimental) andr
 **Please note that this part of the plugin is not stable, so API may change in the future**
 
 ## To use with Chrome custom tabs for android:
-install the master version of the plugin
+1. In Android Studio: open the SDK manager, then go to the 'SDK Tools' tab, and check 'Android Support Repository' (You only need to do it once per machine, it's also available via CLI if you don't use Android Studio).
+
+2. Install the master version of the plugin
 `cordova plugin add --save git@github.com:EddyVerbruggen/cordova-plugin-safariviewcontroller.git`
 
 ## Documentation
