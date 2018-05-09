@@ -16,7 +16,7 @@ As a rule of thumb, The API is meant to be equal to the iOS version of the plugi
 `isAvailable(callback)` just like in the iOS version of the plugin.
 ### Show
 As in iOS it accepts an options object and a success and fail callbacks.
-`show(successCallback, failCallback, {options})`
+`show({options}, successCallback, failCallback)`
 #### Options:
 * `url` - String, required.
 * `toolbarColor` - String, default: light gray. Supported formats are: #RRGGBB #AARRGGBB or a named color ([full list](https://developer.android.com/reference/android/graphics/Color.html#parseColor(java.lang.String))).
