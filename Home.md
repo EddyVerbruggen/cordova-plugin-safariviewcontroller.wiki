@@ -7,7 +7,7 @@ If you liked this plugin, we invite you to check out its new (experimental) andr
 1. In Android Studio: open the SDK manager, then go to the 'SDK Tools' tab, and check 'Android Support Repository' (You only need to do it once per machine, it's also available via CLI if you don't use Android Studio).
 
 2. Install the master version of the plugin
-`cordova plugin add --save git@github.com:EddyVerbruggen/cordova-plugin-safariviewcontroller.git`
+`cordova plugin add --save https://github.com/EddyVerbruggen/cordova-plugin-safariviewcontroller`
 
 ## Documentation
 As a rule of thumb, The API is meant to be equal to the iOS version of the plugin as much as possible
