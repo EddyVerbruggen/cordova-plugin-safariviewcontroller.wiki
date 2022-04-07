@@ -23,11 +23,16 @@ As in iOS it accepts an options object and a success and fail callbacks.
 * `animated` - Boolean, default: true.
 * `transition` - String, default: "slide" (it's also the only animation available at the moment) The browser window will slide in from the right.
 * `showDefaultShareMenuItem` (default false) - if set to true, will add a menu entry to share the current URL.  
+
 any other option will be ignored.  
-`successCallback` may be called once when the tab is loaded and once when it is closed.
+
+`successCallback(data)` may be called once when the tab is loaded and once when it is closed.
 an object with one property: `event` that describes what happened is supplied (equals to either `'loaded'` or `'closed'`).  
+
 You can get better performance if you will call `warmUp` and `mayLaunchUrl` before the call to `show` (see below).
 but don't forget to read through the [Best practices section](https://developer.chrome.com/multidevice/android/customtabs#bestpractices)
+
+`errorCallback(error)` is called when someting went wrong.
 
 ### connectToService
 `connectToService(successCallback, failCallback)` - trying to connect to the Chrome's custom tabs service. you must call this method before calling any of the other methods listed below.
